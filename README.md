@@ -45,6 +45,7 @@ Each experiment typically includes:
 
 - Decision Tree for Loan Prediction
 - Logistic Regression for Credit Risk Scoring
+- Random Forest & XGBoost for Credit Risk: SHAP, Fairness Metrics and Security Attacks
 
 ## Disclaimer
 
