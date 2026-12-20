@@ -203,7 +203,7 @@ real fraud succeeds 97% of the time.
 ---
 
 ## Related
-* Blog 3 (Random Forest & XGBoost): [add Medium link](https://medium.com/ai-ethics-and-security-experiments/fair-explainable-and-still-breakable-auditing-random-forest-xgboost-bdfe4107a515)
-* Blog 4 (SHAP, fairness metrics & attacks): [add Medium link](https://medium.com/ai-ethics-and-security-experiments/fair-explainable-and-still-breakable-auditing-random-forest-xgboost-bdfe4107a515?postPublishedType=initial)
+* Blog 3 [Random Forest & XGBoost](https://medium.com/ai-ethics-and-security-experiments/fair-explainable-and-still-breakable-auditing-random-forest-xgboost-bdfe4107a515)
+* Blog 4 [SHAP, fairness metrics & attacks](https://medium.com/ai-ethics-and-security-experiments/fair-explainable-and-still-breakable-auditing-random-forest-xgboost-bdfe4107a515?postPublishedType=initial)
 * [Experiment 1: Decision Tree Loan Approval Audit](https://github.com/AdiV121003/AI_ETHICS-SECURITY_EXPERIMENTS/tree/main/ML_MODELS/DecisionTree_LoanApproval_Audit)
 * [Experiment 2: Logistic Regression Credit Risk Audit](https://github.com/AdiV121003/AI_ETHICS-SECURITY_EXPERIMENTS/tree/main/ML_MODELS/Credit_Risk_LogisticRegression)
